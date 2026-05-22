@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/sheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barriecito&family=Bebas+Neue&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+25&family=Jost:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barriecito&family=Bebas+Neue&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+25&family=Jost:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><div class="dropdown">
+                        <a href="#shop">Shop</a>
+                        <div class="dropdown-menu">
+                            <a href="">New Arrivals</a>
+                            <a href="">Best Sellers</a>
+                            <a href="">Trending Apparel</a>
+                            <a href="">Discounts & Offers</a>
+                        </div>
+                    </div></li>
+                    <li><div class="dropdown">
+                        <a href="#pages">Pages</a>
+                        <div class="dropdown-menu">
+                            <a href="">About Us</a>
+                            <a href="">Our Team</a>
+                            <a href="">FAQ</a>
+                        </div>
+                    </div></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="logo" id="logo">Drakkar</div>
+            <div class="quick-links" id="quick-links">
+                <a href=""><i class="fa fa-circle-user"></i></a>
+                <a href=""><i class="fa fa-bag-shopping"></i></a>
+                <div class="search-container" id="searchContainer">
+                    <input type="text" class="search-input" placeholder="Search products...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fa fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+    <section class="home" id="home">
+        <div class="home-content">
+            <h2 class="main-title" id="mainTitle"></h2>
+            <div class="home-buttons">
+                <button class="btn home-main-button">Discover now</button>
+                <button class="btn home-sub-button">Contact us</button>
+            </div>
+        </div>
+    </section>
+    
+    <section class="shop" id="shop">
+        <div class="shop-container">
+            <div class="title-slider">
+                <div class="shop-sldier-header">
+                    <button class="slider-arrow" id="prevTitleBtn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                </div>
+                <h2 class="shop-slider-title" id="shopSliderTitle">New Arrivals</h2>
+                <div class="shop-sldier-header">
+                    <button class="slider-arrow" id="nextTitleBtn">
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+             </div>
+            </div>
+            <nav class="shop-sub-navbar">
+                <ul>
+                    <li><a href="#" class="sub-nav-link active" data-sub="men">Men</a></li>
+                    <li><a href="#" class="sub-nav-link" data-sub="women">Women</a></li>
+                    <li><a href="#" class="sub-nav-link" data-sub="unisex">Unisex</a></li>
+                </ul>
+            </nav>
+            <div class="products-grid" id="productsGrid">
+                <div class="product-box" data-main="new-arrivals" data-sub="men">
+                    <img src="Assets/127330.jpg" alt="Jacket" class="product-img">
+                    <div class="product-infos">
+                        <h5 class="product-category">Jacket</h5>
+                        <h3 class="product-name">Men’s 1996 Retro Nuptse Jacket</h3>
+                        <h5 class="product-price">$399</h5>
+                    </div>
+                </div>
+                <div class="product-box" data-main="trending" data-sub="men">
+                    <img src="Assets/JZ6305_HM1.jpg" alt="Jacket" class="product-img">
+                    <div class="product-infos">
+                        <h5 class="product-category">Jacket</h5>
+                        <h3 class="product-name">Argentina Originals Track Top</h3>
+                        <h5 class="product-price">$110</h5>
+                    </div>
+                </div>
+                <div class="product-box" data-main="best-sellers" data-sub="unisex">
+                    <img src="Assets/M+NK+DF+TCH+WVN+WR+FZ+JKT.jpg" alt="Jacket" class="product-img">
+                    <div class="product-infos">
+                        <h5 class="product-category">Jacket</h5>
+                        <h3 class="product-name">Nike Tech</h3>
+                        <h5 class="product-price">$89</h5>
+                    </div>
+                </div>
+                <div class="product-box" data-main="Discounts" data-sub="women">
+                    <img src="Assets/FFF+W+NK+DF+JSY+SS+STAD+HM.jpg" alt="Jacket" class="product-img">
+                    <div class="product-infos">
+                        <h5 class="product-category">Jersey</h5>
+                        <h3 class="product-name">FFF 2026 Stadium Home</h3>
+                        <div class="prices">
+                            <h5 class="old-product-price">$110</h5>
+                            <h5 class="new-product-price">$99</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="products-box" id="productBox">
+                <div class="card" id="card1" style="grid-area: box1;">
+                    <h5>eternal elegance</h5>
+                    <h3>where dreams<br>meet coture</h3>
+                    <button class="btn shop-now">Shop now</button>
+                </div>
+                <div class="card" id="card2" style="grid-area: box2;">
+                    <h5>Timeless Grace</h5>
+                    <h3>where we provide you<br>what you want</h3>
+                    <button class="btn shop-now">Shop now</button>
+                </div>
+                <div class="card" id="card3" style="grid-area: box3;">
+                    <h5>Classic Allure</h5>
+                    <h3>Enchanting Style For<br>Everey Woman</h3>
+                    <button class="btn shop-now">Shop now</button>
+                </div>
+                <div class="card" id="card4" style="grid-area: box4;">
+                    <h5>Sovereign Elegance</h5>
+                    <h3>chic footwear for<br>city leaving</h3>
+                    <button class="btn shop-now">Shop now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer">
+    <div class="footer-container">
+    
+        <div class="footer-column about-col">
+            <h2 class="footer-logo">Drakkar</h2>
+            <p class="footer-desc">Where dreams meet couture. Discover our carefully curated collections designed for timeless elegance and modern city living.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+
+    
+        <div class="footer-column">
+            <h3>Shop</h3>
+            <ul>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Trending Apparel</a></li>
+                <li><a href="#">Discounts & Offers</a></li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Our Team</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Shipping & Returns</a></li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-column newsletter-col">
+            <h3>Newsletter</h3>
+            <p>Subscribe to receive updates on new arrivals, secret sales, and exclusive offers.</p>
+            <form class="footer-newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+            </form>
+        </div>
+    </div>
+
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Drakkar. All rights reserved.</p>
+        <div class="footer-payments">
+            <i class="fa-brands fa-cc-visa"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-cc-apple-pay"></i>
+            <i class="fa-brands fa-cc-paypal"></i>
+        </div>
+    </div>
+</footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
